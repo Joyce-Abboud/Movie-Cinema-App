@@ -1,14 +1,14 @@
 {
   "files": {
     "main.css": "/Movie-Cinema-App/static/css/main.a69e09ba.css",
-    "main.js": "/Movie-Cinema-App/static/js/main.bd3d37b8.js",
+    "main.js": "/Movie-Cinema-App/static/js/main.71969d2c.js",
     "index.html": "/Movie-Cinema-App/index.html",
     "static/media/search.svg": "/Movie-Cinema-App/static/media/search.981b582ea232c3cb047eca919deaf9e8.svg",
     "main.a69e09ba.css.map": "/Movie-Cinema-App/static/css/main.a69e09ba.css.map",
-    "main.bd3d37b8.js.map": "/Movie-Cinema-App/static/js/main.bd3d37b8.js.map"
+    "main.71969d2c.js.map": "/Movie-Cinema-App/static/js/main.71969d2c.js.map"
   },
   "entrypoints": [
     "static/css/main.a69e09ba.css",
-    "static/js/main.bd3d37b8.js"
+    "static/js/main.71969d2c.js"
   ]
 }
